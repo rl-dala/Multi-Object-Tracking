@@ -1,4 +1,5 @@
 # Multi-Object-Tracking
+
 Pet project on tracking objects
 
 MOTA (Multi Object Tracking Accuracy) metric is computed across all frames as:
@@ -13,7 +14,9 @@ IDF1 (Identity F1 score) evaluates how long the tracker correctly identifies an 
 $$ IDF1 = \frac{2 \times ID TP}{2 \times ID TP + ID FP + ID FN} = \frac{2 \times Precision \times Recall}{Precision + Recall}$$
 
 To add:
-* Add following metrics:
-    * MOTA
-    * IDF1
-    * ID switches
+
+* MOTA
+
+* IDF1
+
+* ID switches

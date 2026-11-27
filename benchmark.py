@@ -53,7 +53,7 @@ for i in image_paths[warmup_frames:]:
         torch.cuda.synchronize() # Synchronize CUDA
         
     time_per_prediction.append((time.perf_counter() - start) * 1000) # Full end-to-end prediction time in milliseconds
-    time_per_inference.append(results[0].speed['inference']) # Inference time in milliseconds
+    time_per_inference.append(  [0].speed['inference']) # Inference time in milliseconds
     frame_boxes_count.append(len(results[0].boxes))
 
 if len(time_per_prediction) == 0:
